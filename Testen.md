@@ -24,3 +24,47 @@ Klik door de tijdlijn en geef feedback over je ervaring.
 6. Hoe zou je de visuele weergave van de tijdlijn beoordelen?
 
 7. Zou je iets willen toevoegen of veranderen om de gebruikerservaring te verbeteren?
+
+## Test met een eerste jaar
+**Manier van werken**
+Ik heb als eerste getest met twee eerste jaar. Ik heb hem de vragen voor geleged die ik had bedacht en de instructies laten lezen voor het testen.
+
+### Antwoorden eerste jaars
+
+1. Was het duidelijk dat je op de bollen moest klikken om tekst te zien?
+Eerste antwoord:
+
+Tweede antwoord:
+
+
+2. Hoe vond je de algemene gebruiksvriendelijkheid van de tijdlijn?
+Eerste antwoord:
+
+Tweede antwoord
+
+3. Kon je gemakkelijk navigeren tussen de verschillende tekstblokken door op de bollen te klikken?
+Eerste antwoord:
+
+Tweede antwoord
+
+4. Was de volgorde van de informatie logisch op de tijdlijn?
+Eerste antwoord:
+
+Tweede antwoord
+
+5. Zijn er suggesties die je hebt om de tijdlijninterface te verbeteren?
+Eerste antwoord:
+
+Tweede antwoord
+
+6. Hoe zou je de visuele weergave van de tijdlijn beoordelen?
+Eerste antwoord:
+
+Tweede antwoord
+
+7. Zou je iets willen toevoegen of veranderen om de gebruikerservaring te verbeteren?
+Eerste antwoord:
+
+Tweede antwoord
+
+
