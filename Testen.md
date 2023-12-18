@@ -5,9 +5,7 @@ In deze test wil ik dat de interactieve tijdlijn getest wordt.
 
 ### Instructies:
 
-Je zult een tijdlijn zien met verschillende bollen (cirkels).
-Klik op elke bol om de bijbehorende tekst weer te geven.
-Klik door de tijdlijn en geef feedback over je ervaring.
+Je komt op een website en je wilt meer te weten komen over be-rain.
 
 ### Vragen:
 
