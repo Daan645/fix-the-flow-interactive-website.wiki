@@ -131,4 +131,17 @@ Aantwoord tweede jaars
 
 plaatjes toevoegen.
 
+## Issues 
+
+Ik heb gevraagd of de testers [Issues](https://github.com/Daan645/fix-the-flow-interactive-website/issues) wouden inschieten aan de hand van de antwoorden die ze hebben gegeven zodat ik mijn interactie kan verbeteren.
+
+**Issues**:
+![image](https://github.com/Daan645/fix-the-flow-interactive-website/assets/54812898/c7521516-79cd-4ecd-b7c7-b1f49d41a67f)
+
+Ook heb ik een issue afgesloten met een comment na deze te verwerken. We kwamen erachter dat de witte bollen niet de cursor veranderde waardoor het geen knop leek. Dit heb ik aangepast door middel van cursor:pointer; toetevoegen.
+
+![image](https://github.com/Daan645/fix-the-flow-interactive-website/assets/54812898/285e2c30-f9bd-4d1e-b5ec-41cbcad824f5)
+
+
+
 
