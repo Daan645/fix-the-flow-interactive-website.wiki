@@ -32,30 +32,33 @@ Ik heb als eerste getest met twee eerste jaar. Ik heb hem de vragen voor geleged
 ### Antwoorden eerste jaars
 
 1. Was het duidelijk dat je op de bollen moest klikken om tekst te zien?
-Eerste antwoord: Het id duidelijk door de tekst.
+Eerste jaars antwoord: Het id duidelijk door de tekst.
 
-Tweede antwoord:
+Eerste jaars antwoord:
 Erg duidelijk.
 
+Antwoord tweedejaars
 Tekst opvallender maken en de mousepointer veranderen als je op de bollen staat.
 
 
 2. Hoe vond je de algemene gebruiksvriendelijkheid van de tijdlijn?
 Eerste antwoord: Goed, makkelijk te gebruiken.
 
-Tweede antwoord:
+Eerste jaars antwoord:
 Was makkelijk te vinden.
 
+Eerste jaars antwoord:
 ziet erg goed uit en goede contrast.
 
 
 3. Kon je gemakkelijk navigeren tussen de verschillende tekstblokken door op de bollen te klikken?
-Eerste antwoord:
+Eerste jaars antwoord:
 Ja erg simpel.
 
-Tweede antwoord:
+Eerste jaars antwoord:
 Erg makkelijk.
 
+Antwoord tweedejaars
 erg simpel
 
 
@@ -64,35 +67,40 @@ erg simpel
 Eerste antwoord:
 Het is duidelijke informatie.
 
-Tweede antwoord:
+Eerste jaars antwoord:
 Ja.
 
+Antwoord tweedejaars
 Pijltje naar beneden voor volgorde ou duidelijker zijn.
 
 5. Zijn er suggesties die je hebt om de tijdlijninterface te verbeteren?
-Eerste antwoord:
+Eerste jaars antwoord:
 Waarom contact bij elke tekst.
-Tweede antwoord:
+
+Eerste jaars antwoord:
 hoe weetje dat je het weer weg kan klikken?
 
+Antwoord tweedejaars
 Mooier lettertype, streep weg onder contact link en knop naar groen tijdens hover, next button.
 
 6. Hoe zou je de visuele weergave van de tijdlijn beoordelen?
-Eerste antwoord:
+Eerste jaars antwoord:
 Ziet er goed uit maar voldoet het aan de huisstijl?
 
-Tweede antwoord
+Eerste jaars antwoord:
 misschien een animatie
 
+Antwoord tweedejaars
 tijdlijn onderelkaar op mobile (optioneel).
 
 7. Zou je iets willen toevoegen of veranderen om de gebruikerservaring te verbeteren?
-Eerste antwoord:
+Eerste jaars antwoord:
 Een button die ernaartoe verwijst.
 
-Tweede antwoord
+Eerste jaars antwoord:
 contact knoppen weg
 
+Aantwoord tweede jaars
 plaatjes toevoegen.
 
 
