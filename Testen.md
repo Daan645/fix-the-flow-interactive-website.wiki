@@ -3,7 +3,7 @@
 ### Wat test ik?
 In deze test wil ik dat de interactieve tijdlijn getest wordt.
 
-### Instructies:
+### Scenario:
 
 Je komt op een website en je wilt meer te weten komen over be-rain.
 
