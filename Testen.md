@@ -35,24 +35,28 @@ Ik heb als eerste getest met twee eerste jaar. Ik heb hem de vragen voor geleged
 Eerste antwoord: Het id duidelijk door de tekst.
 
 Tweede antwoord:
+Erg duidelijk.
 
 
 2. Hoe vond je de algemene gebruiksvriendelijkheid van de tijdlijn?
 Eerste antwoord: Goed, makkelijk te gebruiken.
 
-Tweede antwoord
+Tweede antwoord:
+Was makkelijk te vinden.
 
 3. Kon je gemakkelijk navigeren tussen de verschillende tekstblokken door op de bollen te klikken?
 Eerste antwoord:
 Ja erg simpel.
 
-Tweede antwoord
+Tweede antwoord:
+Erg makkelijk.
 
 4. Was de volgorde van de informatie logisch op de tijdlijn?
 Eerste antwoord:
 Het is duidelijke informatie.
 
-Tweede antwoord
+Tweede antwoord:
+Ja.
 
 5. Zijn er suggesties die je hebt om de tijdlijninterface te verbeteren?
 Eerste antwoord:
@@ -65,11 +69,13 @@ Eerste antwoord:
 Ziet er goed uit maar voldoet het aan de huisstijl?
 
 Tweede antwoord
+misschien een animatie
 
 7. Zou je iets willen toevoegen of veranderen om de gebruikerservaring te verbeteren?
 Eerste antwoord:
 Een button die ernaartoe verwijst.
 
 Tweede antwoord
+contact knoppen weg
 
 
