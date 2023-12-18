@@ -37,12 +37,17 @@ Eerste antwoord: Het id duidelijk door de tekst.
 Tweede antwoord:
 Erg duidelijk.
 
+Tekst opvallender maken en de mousepointer veranderen als je op de bollen staat.
+
 
 2. Hoe vond je de algemene gebruiksvriendelijkheid van de tijdlijn?
 Eerste antwoord: Goed, makkelijk te gebruiken.
 
 Tweede antwoord:
 Was makkelijk te vinden.
+
+ziet erg goed uit en goede contrast.
+
 
 3. Kon je gemakkelijk navigeren tussen de verschillende tekstblokken door op de bollen te klikken?
 Eerste antwoord:
@@ -51,6 +56,10 @@ Ja erg simpel.
 Tweede antwoord:
 Erg makkelijk.
 
+erg simpel
+
+
+
 4. Was de volgorde van de informatie logisch op de tijdlijn?
 Eerste antwoord:
 Het is duidelijke informatie.
@@ -58,11 +67,15 @@ Het is duidelijke informatie.
 Tweede antwoord:
 Ja.
 
+Pijltje naar beneden voor volgorde ou duidelijker zijn.
+
 5. Zijn er suggesties die je hebt om de tijdlijninterface te verbeteren?
 Eerste antwoord:
 Waarom contact bij elke tekst.
 Tweede antwoord:
 hoe weetje dat je het weer weg kan klikken?
+
+Mooier lettertype, streep weg onder contact link en knop naar groen tijdens hover, next button.
 
 6. Hoe zou je de visuele weergave van de tijdlijn beoordelen?
 Eerste antwoord:
@@ -71,11 +84,15 @@ Ziet er goed uit maar voldoet het aan de huisstijl?
 Tweede antwoord
 misschien een animatie
 
+tijdlijn onderelkaar op mobile (optioneel).
+
 7. Zou je iets willen toevoegen of veranderen om de gebruikerservaring te verbeteren?
 Eerste antwoord:
 Een button die ernaartoe verwijst.
 
 Tweede antwoord
 contact knoppen weg
+
+plaatjes toevoegen.
 
 
